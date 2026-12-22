@@ -4,7 +4,7 @@ README do perfil GitHub institucional da Anna Luiza Cerqueira, Desenvolvedora Jr
 
 ## Regras
 - Nunca usar arquivos, imagens ou links do repositório pessoal `devannalu/devannalu` (portfólio, Tech Sisters, redes pessoais).
-- README curto e centralizado, nesta ordem: nome, digitação animada, e-mail, ícones de tecnologias, seção `🏥 Florence | Equipe TIC` (logo, legenda, cobrinha). Sem cards, estatísticas nem imagens decorativas.
+- README curto, com conteúdo centralizado, nesta ordem: cabeçalho (nome, digitação animada, e-mail), `### 🛠️ Tecnologias` (ícones), `### 🏥 Florence | Equipe TIC` (logo, legenda, cobrinha), seções separadas por `---`. Sem cards, estatísticas nem imagens decorativas.
 - Contato público só `estagiarios.tic@clinicaflorence.com.br` (via `mailto:`). Nada de informação interna da Florence.
 - Rosa/vinho nas animações: digitação em `#C9184A`, fonte Fira Code (`readme-typing-svg.demolab.com`).
 - Tecnologias em ícones coloridos do `skillicons.dev`, com `<picture>` para os temas claro e escuro; nunca lista de texto.
