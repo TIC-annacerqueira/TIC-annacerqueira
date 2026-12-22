@@ -1,95 +1,44 @@
-
-<!-- README de perfil · devannalu -->
-
 <div align="center">
-  <a href="https://portfolio.devannalu.com">
-    <picture>
-      <source media="(prefers-color-scheme: light)" srcset="assets/topo-light.png" />
-      <img src="assets/topo-dark.png" alt="Anna Luiza — devAnnalu" width="100%" />
-    </picture>
-  </a>
-</div>
 
-<br />
+# 🍒 Olá, eu sou a Anna Luiza Cerqueira!
 
-<div align="center">
-  <a href="https://portfolio.devannalu.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/botao-portfolio-light.png" /><img src="assets/botao-portfolio-dark.png" alt="Meu portfólio" height="30" /></picture></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/devannalu"><picture><source media="(prefers-color-scheme: light)" srcset="assets/botao-linkedin-light.png" /><img src="assets/botao-linkedin-dark.png" alt="LinkedIn" height="30" /></picture></a>
-  &nbsp;
-  <a href="https://www.instagram.com/dev.annalu/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/botao-instagram-light.png" /><img src="assets/botao-instagram-dark.png" alt="Instagram" height="30" /></picture></a>
-  &nbsp;
-  <a href="mailto:devannalu0@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/botao-email-light.png" /><img src="assets/botao-email-dark.png" alt="E-mail" height="30" /></picture></a>
-</div>
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C9184A&center=true&vCenter=true&width=480&lines=Desenvolvedora+Jr+na+Florence;Equipe+TIC;Tecnologia+que+apoia+o+cuidado"
+  alt="Desenvolvedora Jr na Florence · Equipe TIC · Tecnologia que apoia o cuidado"
+/>
 
-<br />
+<sub>✉️ <a href="mailto:estagiarios.tic@clinicaflorence.com.br">estagiarios.tic@clinicaflorence.com.br</a></sub>
+
+<br /><br />
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/perfil-light.svg" />
-  <img src="assets/perfil-dark.svg" alt="Apresentação da Annalu: desenvolvedora de software e fundadora da Tech Sisters" width="100%" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,ts,react,nodejs,git,github,vscode&theme=light&perline=12" />
+  <img
+    src="https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,ts,react,nodejs,git,github,vscode&theme=dark&perline=12"
+    alt="PHP, Laravel, MySQL, HTML, CSS, JavaScript, TypeScript, React, Node.js, Git, GitHub e VS Code"
+  />
 </picture>
 
-<br />
+<br /><br />
 
-## 01 / Projetos em destaque
+## 🏥 Florence | Equipe TIC
 
-**Hub de Avaliação**  
-Aplicação interna desenvolvida em **PHP 8.3**, voltada à organização de processos de avaliação e ao apoio às rotinas de trabalho.
+<a href="https://saude.clinicaflorence.com.br/">
+  <img
+    src="./logo-florence.svg"
+    alt="Florence, Hospital de Transição"
+    width="240"
+  />
+</a>
 
-**CRM Personalizado**  
-Sistema desenvolvido em **PHP 8.3** para centralizar informações e apoiar a gestão de relacionamentos e processos internos.
+<sub>Tecnologia da Informação e Comunicação</sub>
 
-> Gosto de criar soluções que simplificam rotinas e fazem sentido para quem realmente vai utilizá-las.
+<br /><br />
 
-[Conheça mais projetos no meu portfólio](https://portfolio.devannalu.com)
+<img
+  src="https://raw.githubusercontent.com/TIC-annacerqueira/TIC-annacerqueira/output/snake-cherry.svg"
+  alt="Animação das contribuições no GitHub"
+  width="100%"
+/>
 
----
-
-## 02 / Tecnologias & ferramentas
-
-**Back-end e APIs**  
-`PHP` · `Laravel` · `Java` · `Spring Boot` · `Node.js` · `Python` · `APIs REST`
-
-**Front-end**  
-`JavaScript` · `TypeScript` · `Next.js` · `HTML` · `CSS`
-
-**Dados e desenvolvimento**  
-`MySQL` · `PostgreSQL` · `Prisma` · `Git` · `GitHub` · `Docker`
-
----
-
-## 03 / Além do código
-
-Sou fundadora da **Tech Sisters**, uma comunidade que conecta mulheres na tecnologia e cria oportunidades de aprendizado, colaboração e desenvolvimento profissional.
-
-Também gosto de compartilhar conhecimento, participar de comunidades e explorar novas tecnologias — principalmente desenvolvimento de software e inteligência artificial.
-
-[Conheça a Tech Sisters](https://www.instagram.com/tech.sisterss/)
-
----
-
-## 04 / Minha atividade
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devannalu/devannalu/output/constelacao-light.svg" />
-    <img src="https://raw.githubusercontent.com/devannalu/devannalu/output/constelacao-dark.svg" alt="Constelação das minhas contribuições no GitHub: cada estrela representa um dia de atividade" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub>Uma estrela por dia de contribuição ✦</sub>
-</p>
-
----
-
-<p align="center">
-  <img src="assets/cereja.svg" alt="Cerejinhas" width="28" />
-</p>
-
-<p align="center">
-  <strong>Vamos construir alguma coisa legal?</strong><br />
-  <a href="mailto:devannalu0@gmail.com">E-mail</a> ·
-  <a href="https://www.linkedin.com/in/devannalu">LinkedIn</a> ·
-  <a href="https://portfolio.devannalu.com">Portfólio</a>
-</p>
+</div>
