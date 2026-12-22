@@ -7,13 +7,6 @@
 
 ---
 
-### 🍷 Sobre mim
-
-- 💼 Desenvolvedora Jr na **Florence**
-- 📫 Fale comigo: [estagiarios.tic@clinicaflorence.com.br](mailto:estagiarios.tic@clinicaflorence.com.br)
-
----
-
 ### 🛠️ Stack
 
 <p align="center">
