@@ -10,7 +10,6 @@
 ### 🍷 Sobre mim
 
 - 💼 Desenvolvedora Jr na **Florence**, na equipe de **TIC**
-- 🔭 Atualmente trabalhando com **desenvolvimento** na Florence
 - 📫 Fale comigo: [estagiarios.tic@clinicaflorence.com.br](mailto:estagiarios.tic@clinicaflorence.com.br)
 
 ---
@@ -31,7 +30,7 @@
 
 ---
 
-### 🐍 Comendo cerejas 🍒
+###🍒
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/TIC-annacerqueira/TIC-annacerqueira/output/snake-cherry.svg" alt="Cobrinha comendo minhas contribuições" />
